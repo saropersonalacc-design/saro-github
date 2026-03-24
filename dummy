@@ -1,0 +1,13 @@
+<html>
+<head>
+  <title>PHP login system</title>
+  //insert style.css file inside index.html
+  <link rel="stylesheet"type="text/css"href="style.css>
+</head>
+<body>
+  <div id="frm">
+    <h1>login</h1>
+    <form name="f1"action="authentication.php"onsubmit="return validation()"method="POST">
+  <p>
+    <label>user name:</label>
+    <input 
